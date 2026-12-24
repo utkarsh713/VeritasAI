@@ -57,13 +57,11 @@ def get_chatbot() -> ChatbotEngine:
     return ChatbotEngine()
 
 
-@st.cache_data(ttl=get_settings().news_cache_seconds, show_spinner=False)
 def fetch_news(category: str, country: str) -> NewsResult:
     return get_news_engine().fetch(category, country=country)
 
 
 def refresh_news() -> None:
-    fetch_news.clear()
     get_news_engine().clear_cache()
 
 
