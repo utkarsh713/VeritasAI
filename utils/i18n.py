@@ -11,7 +11,7 @@ T = {
  "en": {
   "nav.dashboard": "Dashboard", "nav.detector": "News Detector", "nav.news": "Live News", "nav.url": "URL Analyzer", "nav.image": "Image Analyzer",
   "nav.factcheck": "Fact Check Hub", "nav.history": "My History", "nav.analytics": "Analytics", "nav.bookmarks": "Bookmarks", "nav.vera": "VERA AI Assistant",
-  "nav.settings": "Settings", "nav.help": "Help & Support", "nav.logout": "Logout", "nav.admin": "Admin",
+  "nav.settings": "Settings", "nav.logout": "Logout", "nav.admin": "Admin",
   "common.analyze": "Analyze", "common.clear": "Clear", "common.example": "Example", "common.search": "Search", "common.save": "Save changes",
   "common.cancel": "Cancel", "common.delete": "Delete", "common.export_csv": "Export CSV", "common.download_pdf": "Download PDF report",
   "common.prepare_pdf": "Prepare PDF report", "common.bookmark": "Bookmark", "common.remove_bookmark": "Remove bookmark", "common.details": "View details",
@@ -48,13 +48,13 @@ T = {
   "auth.register_sub": "Create your free account in seconds.", "auth.created": "Account created! Please log in.", "auth.logged_out": "You have been logged out.",
   "auth.login_required": "Please log in to continue.", "auth.back_home": "← Back to home",
   "land.tagline": "Verify. Analyze. Trust.", "land.cta_login": "Login", "land.cta_register": "Create Account",
-  "help.title": "Help & Support", "vera.title": "VERA AI Assistant",
+  "vera.title": "VERA AI Assistant",
   "msg.db_down": "Database unavailable — changes cannot be saved.", "msg.not_found": "Record not found.", "msg.deleted": "Record deleted.",
  },
  "hi": {
   "nav.dashboard": "डैशबोर्ड", "nav.detector": "न्यूज़ डिटेक्टर", "nav.news": "लाइव न्यूज़", "nav.url": "यूआरएल विश्लेषक", "nav.image": "इमेज विश्लेषक",
   "nav.factcheck": "फ़ैक्ट चेक हब", "nav.history": "मेरा इतिहास", "nav.analytics": "विश्लेषण (एनालिटिक्स)", "nav.bookmarks": "बुकमार्क", "nav.vera": "VERA एआई सहायक",
-  "nav.settings": "सेटिंग्स", "nav.help": "सहायता", "nav.logout": "लॉग आउट", "nav.admin": "एडमिन",
+  "nav.settings": "सेटिंग्स", "nav.logout": "लॉग आउट", "nav.admin": "एडमिन",
   "common.analyze": "विश्लेषण करें", "common.clear": "साफ़ करें", "common.example": "उदाहरण", "common.search": "खोजें", "common.save": "बदलाव सहेजें",
   "common.cancel": "रद्द करें", "common.delete": "हटाएँ", "common.export_csv": "CSV निर्यात", "common.download_pdf": "PDF रिपोर्ट डाउनलोड करें",
   "common.prepare_pdf": "PDF रिपोर्ट तैयार करें", "common.bookmark": "बुकमार्क करें", "common.remove_bookmark": "बुकमार्क हटाएँ", "common.details": "विवरण देखें",
@@ -91,7 +91,7 @@ T = {
   "auth.register_sub": "कुछ ही सेकंड में अपना निःशुल्क खाता बनाएँ।", "auth.created": "खाता बन गया! कृपया लॉग इन करें।", "auth.logged_out": "आप लॉग आउट हो गए हैं।",
   "auth.login_required": "जारी रखने के लिए कृपया लॉग इन करें।", "auth.back_home": "← होम पर वापस",
   "land.tagline": "जाँचें। परखें। भरोसा करें।", "land.cta_login": "लॉग इन", "land.cta_register": "खाता बनाएँ",
-  "help.title": "सहायता", "vera.title": "VERA एआई सहायक",
+  "vera.title": "VERA एआई सहायक",
   "msg.db_down": "डेटाबेस उपलब्ध नहीं — बदलाव सहेजे नहीं जा सकते।", "msg.not_found": "रिकॉर्ड नहीं मिला।", "msg.deleted": "रिकॉर्ड हटा दिया गया।",
  },
 }

@@ -12,7 +12,7 @@ from utils.ui import get_storage
 
 APP = str(Path(__file__).resolve().parent.parent / "app.py")
 PW = "Str0ngPass!"
-PAGES = ["dashboard", "detect", "news", "url", "image", "factcheck", "history", "analytics", "bookmarks", "vera", "settings", "help"]
+PAGES = ["dashboard", "detect", "news", "url", "image", "factcheck", "history", "analytics", "bookmarks", "vera", "settings"]
 
 
 def new_app() -> AppTest:

@@ -14,13 +14,13 @@ from components.ticker import render_ticker                             # noqa: 
 from utils.helpers import esc                                           # noqa: E402
 from utils.ui import fetch_news, get_storage, html, init_state, inject_css, t  # noqa: E402
 from views import (about, admin, analytics, analyzer, bookmarks, dashboard, factcheck, history, image_analyzer,  # noqa: E402
-                   landing, news, settings, url_analyzer, vera, help_support)
+                   landing, news, settings, url_analyzer, vera)
  
 PAGES = {  # page key -> (module, title key)
     "dashboard": (dashboard, "nav.dashboard"), "detect": (analyzer, "nav.detector"), "news": (news, "nav.news"), "url": (url_analyzer, "nav.url"),
     "image": (image_analyzer, "nav.image"), "factcheck": (factcheck, "nav.factcheck"), "history": (history, "nav.history"),
     "analytics": (analytics, "nav.analytics"), "bookmarks": (bookmarks, "nav.bookmarks"), "vera": (vera, "nav.vera"),
-    "settings": (settings, "nav.settings"), "help": (help_support, "help.title"), "admin": (admin, "nav.admin"),
+    "settings": (settings, "nav.settings"), "admin": (admin, "nav.admin"),
 }
 
 
