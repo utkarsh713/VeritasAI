@@ -12,13 +12,30 @@ from functools import lru_cache
 from pathlib import Path
 
 from dotenv import load_dotenv
+import streamlit as st
+from streamlit.errors import StreamlitSecretNotFoundError
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 
+def _get(name: str, default="") -> str:
+    """Read configuration from environment variables or Streamlit secrets."""
+    value = os.environ.get(name)
+    if value is not None and value.strip():
+        return value
+
+    try:
+        value = st.secrets.get(name, default)
+    except StreamlitSecretNotFoundError:
+        value = default
+
+    return str(value) if value is not None else str(default)
+
+
+
 def _bool(name: str, default: bool) -> bool:
-    raw = os.environ.get(name)
+    raw = _get(name, "")
     if raw is None or raw.strip() == "":
         return default
     return raw.strip().lower() in {"1", "true", "yes", "on"}
@@ -26,14 +43,14 @@ def _bool(name: str, default: bool) -> bool:
 
 def _int(name: str, default: int) -> int:
     try:
-        return int(os.environ.get(name, "") or default)
+        return int(_get(name, str(default)) or default)
     except ValueError:
         return default
 
 
 def _float(name: str, default: float) -> float:
     try:
-        return float(os.environ.get(name, "") or default)
+        return float(_get(name, str(default)) or default)
     except ValueError:
         return default
 
@@ -112,7 +129,7 @@ class Settings:
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-    env = os.environ.get
+    env = _get
 
     return Settings(
         # External APIs

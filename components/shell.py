@@ -7,7 +7,7 @@ from utils.ui import fetch_news, goto, html, t
 
 NAV = [("dashboard", "nav.dashboard", "📊"), ("detect", "nav.detector", "🎯"), ("news", "nav.news", "📰"), ("url", "nav.url", "🔗"),
        ("image", "nav.image", "🖼️"), ("factcheck", "nav.factcheck", "✅"), ("history", "nav.history", "🕘"), ("analytics", "nav.analytics", "📈"),
-       ("bookmarks", "nav.bookmarks", "🔖"), ("vera", "nav.vera", "🤖"), ("settings", "nav.settings", "⚙️")]
+       ("bookmarks", "nav.bookmarks", "🔖"), ("vera", "nav.vera", "🤖"), ("settings", "nav.settings", "⚙️"), ("help", "help.title", "?")]
 
 
 def _initials(name: str) -> str:

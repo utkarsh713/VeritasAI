@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 _tmp = tempfile.mkdtemp(prefix="veritas_test_")
 os.environ.update({"DB_HOST": "127.0.0.1", "DB_PORT": "1", "DB_CONNECT_TIMEOUT": "1", "DB_USER": "x", "DB_PASSWORD": "x",
-                   "DB_FALLBACK_SQLITE": "true", "SQLITE_PATH": str(Path(_tmp) / "test.db"), "NEWS_API_KEY": "", "ANTHROPIC_API_KEY": "",
+                   "DB_FALLBACK_SQLITE": "true", "SQLITE_PATH": str(Path(_tmp) / "test.db"), "NEWS_API_KEY": "", "GEMINI_API_KEY": "", "ANTHROPIC_API_KEY": "",
                    "MODEL_PATH": str(Path(_tmp) / "none.joblib"), "METRICS_PATH": str(Path(_tmp) / "none.json"), "DB_URL": "", "BCRYPT_ROUNDS": "4", "APP_ENV": "development", "SMTP_HOST": "", "SMTP_FROM": "", "GOOGLE_FACTCHECK_API_KEY": "",
                    "APP_BASE_URL": "http://localhost:8501", "MAX_LOGIN_FAILURES": "5", "LOCKOUT_MINUTES": "15"})
 
