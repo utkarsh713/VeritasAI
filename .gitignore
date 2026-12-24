@@ -1,0 +1,23 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+data/*.db
+data/*.sqlite
+data/dev_reset_links.log
+models/*.joblib
+models/*.pkl
+*.log
+.DS_Store
+Thumbs.db
+
+# Include the trained model for deployment
+!models/fake_news_model.joblib
+data/*.csv
+data/*.zip
+*.backup
+*.before_*
+*.light-backup

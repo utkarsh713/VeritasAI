@@ -1,0 +1,97 @@
+{
+  "algorithm": "TF-IDF + Logistic Regression",
+  "dataset": "WELFake_Dataset.csv",
+  "trained_at": "2026-12-23T13:34:03Z",
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "fake_label": 1,
+  "n_total": 62536,
+  "n_train": 50028,
+  "n_test": 12508,
+  "duplicates_removed": 8601,
+  "class_balance": {
+    "fake": 27919,
+    "real": 34617
+  },
+  "accuracy": 94.92,
+  "precision": 94.24,
+  "recall": 94.38,
+  "f1": 94.31,
+  "confusion_matrix": [
+    [
+      6602,
+      322
+    ],
+    [
+      314,
+      5270
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "real",
+    "fake"
+  ],
+  "classification_report": {
+    "real": {
+      "precision": 0.954598033545402,
+      "recall": 0.9534950895436164,
+      "f1-score": 0.9540462427745665,
+      "support": 6924.0
+    },
+    "fake": {
+      "precision": 0.9424177396280401,
+      "recall": 0.9437679083094556,
+      "f1-score": 0.943092340730136,
+      "support": 5584.0
+    },
+    "accuracy": 0.9491525423728814,
+    "macro avg": {
+      "precision": 0.948507886586721,
+      "recall": 0.948631498926536,
+      "f1-score": 0.9485692917523513,
+      "support": 12508.0
+    },
+    "weighted avg": {
+      "precision": 0.9491603327751311,
+      "recall": 0.9491525423728814,
+      "f1-score": 0.9491560453796113,
+      "support": 12508.0
+    }
+  },
+  "top_fake_terms": [
+    "featured image",
+    "image",
+    "featured",
+    "twitter com",
+    "2016",
+    "read",
+    "getty",
+    "com",
+    "getty images",
+    "october",
+    "hillary",
+    "november",
+    "just",
+    "watch",
+    "obama"
+  ],
+  "top_real_terms": [
+    "said",
+    "president donald",
+    "follow",
+    "reuters",
+    "thursday",
+    "twitter",
+    "friday",
+    "tuesday",
+    "wednesday",
+    "monday",
+    "ms",
+    "2017",
+    "percent",
+    "mr",
+    "sunday"
+  ],
+  "data_sha256": "3a5db38a42b62864",
+  "note": "Metrics are measured on a held-out split of the supplied dataset only. They do not guarantee accuracy on news from other sources or time periods."
+}
