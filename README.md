@@ -240,10 +240,8 @@ BCA (Honours with Research), Computer Science
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/utkarsh-barnwal-1a711b33a/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge)](https://utkarsh713.github.io/Portfolio/)
 
-📧 utkarshbaranwal@gmail.com
-
-⭐ **Found it useful? Star the repository.**
-
-<a href="#-pick-your-path">⬆ Back to top</a>
+<p><a href="mailto:utkarshbaranwal@gmail.com"><img src="docs/readme/btn-mail.svg" height="40" alt="Email"></a></p>
+<p><a href="https://github.com/utkarsh713/VeritasAI"><img src="docs/readme/btn-star.svg" height="40" alt="Star the repository"></a></p>
+<p><a href="#-pick-your-path"><img src="docs/readme/btn-top.svg" height="40" alt="Back to top"></a></p>
 
 </div>
