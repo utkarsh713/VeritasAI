@@ -9,7 +9,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=070d1f)](https://streamlit.io/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF_+_LogReg-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=070d1f)](https://scikit-learn.org/)
 
-**[🎬 Tour](#-take-the-tour)** &nbsp;•&nbsp; **[⚙️ How it works](#%EF%B8%8F-how-it-works)** &nbsp;•&nbsp; **[🧠 Model](#-inside-the-model)** &nbsp;•&nbsp; **[🚀 Run it](#-run-it-locally)** &nbsp;•&nbsp; **[❓ FAQ](#-faq)** &nbsp;•&nbsp; **[👨‍💻 Developer](#-developer)**
+<p><a href="#-take-the-tour"><img src="docs/readme/btn-tour.svg" height="40" alt="Take the Tour"></a> <a href="#%EF%B8%8F-how-it-works"><img src="docs/readme/btn-how.svg" height="40" alt="How it Works"></a> <a href="#-inside-the-model"><img src="docs/readme/btn-model.svg" height="40" alt="The Model"></a><br><a href="#-run-it-locally"><img src="docs/readme/btn-run.svg" height="40" alt="Run it Locally"></a> <a href="#-faq"><img src="docs/readme/btn-faq.svg" height="40" alt="FAQ"></a> <a href="#-developer"><img src="docs/readme/btn-dev.svg" height="40" alt="Developer"></a></p>
 
 </div>
 
@@ -20,12 +20,7 @@
 
 ## 🎯 Pick your path
 
-| I want to… | Go here |
-|:--|:--|
-| 👀 See what it looks like | [Take the tour](#-take-the-tour) |
-| 🧪 Try it now | [Open the live demo](https://veritasai-ztiqjtmkufbmvsszxezqp3.streamlit.app/) |
-| 🛠️ Run it on my PC | [Run it locally](#-run-it-locally) |
-| 🔬 Judge the ML | [Inside the model](#-inside-the-model) |
+<p align="center"><a href="https://veritasai-ztiqjtmkufbmvsszxezqp3.streamlit.app/"><img src="docs/readme/btn-demo.svg" height="40" alt="Live Demo"></a> <a href="#-take-the-tour"><img src="docs/readme/btn-tour.svg" height="40" alt="Take the Tour"></a> <a href="#-run-it-locally"><img src="docs/readme/btn-run.svg" height="40" alt="Run it Locally"></a> <a href="#-inside-the-model"><img src="docs/readme/btn-model.svg" height="40" alt="The Model"></a></p>
 
 ## 🎬 Take the tour
 
