@@ -2,7 +2,7 @@
 
 <img src="docs/readme/hero.svg" width="100%" alt="VeritasAI: Verify. Analyze. Trust.">
 
-<br>
+<br>  
 
 [![Live Demo](https://img.shields.io/badge/▶_Live_Demo-Open_App-22d3ee?style=for-the-badge&labelColor=070d1f)](https://veritasai-ztiqjtmkufbmvsszxezqp3.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=070d1f)](https://www.python.org/)
